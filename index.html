@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Historia y Energía en El Salvador</title>
+  <meta name="description" content="Historia de los trenes en El Salvador y cómo la energía se integra con biodiversidad (tierra y plantas)." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="parallax" id="parallax">
+      <div class="overlay"></div>
+      <div class="container header-inner">
+        <div class="brand">Historia y Energía <span class="sub">en El Salvador</span></div>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" id="menuToggle" aria-label="Abrir menú">
+          <span class="burger"></span>
+        </button>
+        <nav class="nav" id="main-nav">
+          <a href="#hero" class="nav-link">Inicio</a>
+          <a href="#historia" class="nav-link">Historia del Tren</a>
+          <a href="#energia" class="nav-link">Energía y Biodiversidad</a>
+          <a href="#galeria" class="nav-link">Galería</a>
+          <a href="#contacto" class="nav-link">Contacto</a>
+        </nav>
+      </div>
+      <div class="hero-content container">
+        <h1 class="hero-title">Historia del ferrocarril y energías de la tierra</h1>
+        <p class="hero-lead">Explora la conexión entre transporte, tierra y plantas — un recorrido visual y práctico.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#historia">Ver Historia</a>
+          <a class="btn ghost" href="#energia">Aprender Energía</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section id="historia" class="card">
+      <h2>Historia del ferrocarril</h2>
+      <p class="muted">Línea del tiempo con eventos claves.</p>
+
+      <div class="timeline" aria-label="Línea del tiempo">
+        <article class="event" data-year="1882">
+          <h3>1882 — Primeros tramos</h3>
+          <p class="muted">Se inauguran las primeras vías para conectar áreas productoras con puertos.</p>
+        </article>
+
+        <article class="event" data-year="1900">
+          <h3>Principios del siglo XX — Expansión</h3>
+          <p class="muted">Expansión de la red para transporte de café y productos agrícolas.</p>
+        </article>
+
+        <article class="event" data-year="1975">
+          <h3>1975 — Disminución</h3>
+          <p class="muted">El auge de las carreteras reduce el uso ferroviario.</p>
+        </article>
+
+        <article class="event" data-year="2007">
+          <h3>2007 — Cierre parcial</h3>
+          <p class="muted">Cese de operaciones de varias líneas y comienzo de esfuerzos patrimoniales.</p>
+        </article>
+
+        <article class="event" data-year="2020+">
+          <h3>Hoy — Recuperación y memoria</h3>
+          <p class="muted">Proyectos comunitarios rescatan estaciones y memoria histórica.</p>
+        </article>
+      </div>
+
+      <div class="controls">
+        <input id="filterYear" placeholder="Filtrar por año (ej. 1900)">
+        <button class="btn" id="btnFilter">Filtrar</button>
+        <button class="btn ghost" id="btnClear">Limpiar</button>
+      </div>
+    </section>
+
+    <section id="energia" class="card">
+      <h2>Energía, suelo y plantas</h2>
+      <p class="muted">Conceptos y prácticas que integran energía con biodiversidad.</p>
+
+      <div class="grid-2">
+        <div class="card dark">
+          <h3>Biomasa y bioenergía</h3>
+          <p class="muted">Residuos vegetales, madera y cultivos para producir calor, biogás o biocombustibles.</p>
+          <details>
+            <summary>Ejemplo práctico</summary>
+            <p class="muted">Compostaje + biodigestor casero para producir biogás y mejorar el suelo.</p>
+          </details>
+          <img src="https://www.energy.gov/sites/default/files/styles/scale_width_652/public/2016-05/biomass_resources_switchgrass_fields.jpg" alt="Cultivo de biomasa">
+        </div>
+
+        <div class="card dark">
+          <h3>Agroforestería</h3>
+          <p class="muted">Combinar árboles y cultivos mejora la retención de agua, biodiversidad y biomasa disponible.</p>
+          <img src="https://news.mongabay.com/wp-content/uploads/sites/20/2018/03/agroforestry-elsalvador-2-1024x683.jpg" alt="Agroforestería">
+        </div>
+      </div>
+
+      <div class="sim-card card">
+        <h3>Simulador de consumo (estimación básica)</h3>
+        <div class="sim-controls">
+          <select id="appliance">
+            <option value="">-- Selecciona un aparato --</option>
+            <option value="60">Bombillo LED (60 W)</option>
+            <option value="1500">Cocina eléctrica (1500 W)</option>
+            <option value="800">Refrigerador (800 W)</option>
+            <option value="2000">Televisor (2000 W)</option>
+          </select>
+          <input id="hours" type="number" min="0" placeholder="Horas/día">
+          <button class="btn" id="addLoad">Añadir</button>
+          <button class="btn ghost" id="resetLoads">Reiniciar</button>
+        </div>
+        <div id="loads" class="muted">No hay cargas añadidas.</div>
+        <div id="summary" class="summary"></div>
+      </div>
+    </section>
+
+    <section id="galeria" class="card">
+      <h2>Galería</h2>
+      <p class="muted">Imágenes de referencia — trenes, suelo y plantas.</p>
+      <div class="gallery">
+        <figure class="gallery-item"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Steam_locomotive_Fenadesal_Apopa.jpg" alt="Locomotora"><figcaption>Locomotora histórica</figcaption></figure>
+        <figure class="gallery-item"><img src="https://stewards.globallandscapesforum.org/wp-content/uploads/2019/04/cerro-tecana-elsalvador-2-1024x683.jpg" alt="Suelos y bosques"><figcaption>Suelos y bosques</figcaption></figure>
+        <figure class="gallery-item"><img src="https://elsalvadorinenglish.com/wp-content/uploads/2025/02/biogas-plant-elsalvador.jpg" alt="Planta de biogás"><figcaption>Planta de biogás</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="contacto" class="card">
+      <h2>Contacto</h2>
+      <p class="muted">¿Quieres que añada más imágenes o una versión en PDF? Escríbeme.</p>
+      <form id="contactForm">
+        <input id="name" placeholder="Tu nombre" required>
+        <input id="email" placeholder="Tu correo" required>
+        <textarea id="message" placeholder="Mensaje / sugerencia" required></textarea>
+        <div class="form-actions">
+          <button class="btn" type="submit">Enviar</button>
+          <button class="btn ghost" type="button" id="saveDraft">Guardar borrador</button>
+          <div id="formMsg" class="muted"></div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small class="muted">© 2025 — Historia y Energía en El Salvador. Imágenes de referencia (licencias según origen).</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
